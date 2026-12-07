@@ -1,0 +1,56 @@
+[
+ {
+  "query": "cites:Dense passage retrieval for open-domain question answering",
+  "engine": "google_scholar_cites",
+  "cites_id": "12297878394322056306",
+  "hits": 10425,
+  "top": [
+   {
+    "year": 2023,
+    "title": "Retrieval-augmented generation for large language models: A survey",
+    "authors": "Y Gao, Y Xiong, X Gao, K Jia, J Pan, Y Bi, Y Dai\u2026",
+    "venue": "arXiv preprint arXiv \u2026",
+    "doi": null,
+    "oa_url": "https://arxiv.org/pdf/2312.10997",
+    "cited_by": 9710
+   },
+   {
+    "year": 2026,
+    "title": "Retrieval-augmented generation for ai-generated content: A survey",
+    "authors": "P Zhao, H Zhang, Q Yu, Z Wang, Y Geng, F Fu\u2026",
+    "venue": "Data Science and \u2026",
+    "doi": "10.1007/s41019-025-00335-5",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s41019-025-00335-5.pdf",
+    "cited_by": 1245
+   },
+   {
+    "year": 2025,
+    "title": "Smarter, better, faster, longer: A modern bidirectional encoder for fast, memory efficient, and long context finetuning and inference",
+    "authors": "B Warner, A Chaffin, B Clavi\u00e9, O Weller\u2026",
+    "venue": "Proceedings of the \u2026",
+    "doi": null,
+    "oa_url": "https://aclanthology.org/2025.acl-long.127.pdf",
+    "cited_by": 1611
+   },
+   {
+    "year": 2025,
+    "title": "Search-r1: Training llms to reason and leverage search engines with reinforcement learning",
+    "authors": "B Jin, H Zeng, Z Yue, J Yoon, S Arik, D Wang\u2026",
+    "venue": "arXiv preprint arXiv \u2026",
+    "doi": null,
+    "oa_url": "https://arxiv.org/pdf/2503.09516",
+    "cited_by": 1949
+   },
+   {
+    "year": 2024,
+    "title": "A survey on rag meeting llms: Towards retrieval-augmented large language models",
+    "authors": "W Fan, Y Ding, L Ning, S Wang, H Li, D Yin\u2026",
+    "venue": "Proceedings of the 30th \u2026",
+    "doi": "10.1145/3637528.3671470",
+    "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3637528.3671470",
+    "cited_by": 2224
+   }
+  ],
+  "note": "Trimmed to the first 5 of the 20 rows fetched."
+ }
+]

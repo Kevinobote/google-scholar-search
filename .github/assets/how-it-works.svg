@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">How a query flows through google-scholar-search</title>
+  <desc id="d">A query first meets the budget gate, which checks the per-run cap and the reserve. A cached query is answered locally for free. Otherwise one SerpApi Google Scholar search is spent, the response is cached, and the rows are written to a JSON audit file.</desc>
+  <style>
+    .bg { fill:#f3f1ea; }
+    .box { fill:#ffffff; stroke:#c9c5b8; stroke-width:1.2; }
+    .hot { fill:#ffffff; stroke:#b4532a; stroke-width:1.6; }
+    .h { font-family: Georgia, 'Times New Roman', serif; font-size:19px; fill:#1b1b19; }
+    .s { font-family: Georgia, 'Times New Roman', serif; font-size:14px; fill:#6b6a63; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:13px; fill:#6b6a63; }
+    .line { stroke:#1b1b19; stroke-width:1.4; fill:none; }
+    .dash { stroke:#6b6a63; stroke-width:1.2; fill:none; stroke-dasharray:5 5; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1b1b19"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1200" height="300"/>
+
+  <rect class="box" x="40" y="70" width="190" height="110" rx="6"/>
+  <text class="h" x="62" y="108">Your query</text>
+  <text class="m" x="62" y="136">search "…"</text>
+  <text class="m" x="62" y="158">cites --title "…"</text>
+
+  <rect class="hot" x="290" y="70" width="210" height="110" rx="6"/>
+  <text class="h" x="312" y="108">Budget gate</text>
+  <text class="s" x="312" y="136">stops at --max-searches</text>
+  <text class="s" x="312" y="158">and keeps a --reserve</text>
+
+  <rect class="box" x="560" y="70" width="190" height="110" rx="6"/>
+  <text class="h" x="582" y="108">Local cache</text>
+  <text class="s" x="582" y="136">repeat queries</text>
+  <text class="s" x="582" y="158">cost nothing</text>
+
+  <rect class="box" x="810" y="70" width="170" height="110" rx="6"/>
+  <text class="h" x="832" y="108">SerpApi</text>
+  <text class="s" x="832" y="136">Google Scholar</text>
+  <text class="s" x="832" y="158">1 search per page</text>
+
+  <rect class="box" x="1020" y="70" width="150" height="110" rx="6"/>
+  <text class="h" x="1042" y="108">JSON</text>
+  <text class="s" x="1042" y="136">year, venue,</text>
+  <text class="s" x="1042" y="158">citations, PDF</text>
+
+  <path class="line" d="M230 125 H286" marker-end="url(#a)"/>
+  <path class="line" d="M500 125 H556" marker-end="url(#a)"/>
+  <path class="line" d="M750 125 H806" marker-end="url(#a)"/>
+  <path class="line" d="M980 125 H1016" marker-end="url(#a)"/>
+  <path class="dash" d="M655 180 V236 H1095 V184" marker-end="url(#a)"/>
+  <text class="s" x="760" y="258">cache hit: answered locally, no search spent</text>
+
+  <text class="s" x="40" y="40">The API key is read from the environment and never printed, logged or written to results.</text>
+</svg>

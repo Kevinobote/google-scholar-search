@@ -1,0 +1,37 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install --quiet ruff==0.17.6
+      - run: ruff check .
+      - run: python -m py_compile skills/google-scholar-search/scripts/scholar_search.py
+      - run: python -m unittest discover -s tests -v
+      - name: Skill frontmatter has the required fields
+        run: |
+          python - <<'PY'
+          import re, pathlib
+          head = pathlib.Path("skills/google-scholar-search/SKILL.md").read_text().split("---")[1]
+          for field in ("name", "description"):
+              assert re.search(rf"^{field}:", head, re.M), f"missing {field}"
+          assert re.search(r"^name: google-scholar-search$", head, re.M), "name must match folder"
+          print("frontmatter ok")
+          PY
+      - name: Installer works for every agent folder
+        run: |
+          export HOME="$(mktemp -d)"
+          ./install.sh all gemini
+          ./install.sh --link codex
+          for d in .claude/skills .agents/skills .gemini/skills; do test -f "$HOME/$d/google-scholar-search/SKILL.md"; done
+          ./install.sh --uninstall all gemini
+          test -z "$(find "$HOME" -name google-scholar-search)"

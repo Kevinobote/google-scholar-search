@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "google-scholar-search: an agent skill for Google Scholar search and cited-by lookups"
+type: software
+authors:
+  - family-names: Obote
+    given-names: Kevin
+version: 0.2.0
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/Kevinobote/google-scholar-search"
+keywords:
+  - google scholar
+  - literature review
+  - agent skills
+  - claude code
+  - codex

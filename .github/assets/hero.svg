@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">google-scholar-search: a real cited-by check</title>
+  <desc id="d">One command lists every paper that cites a given paper on Google Scholar. Shown: papers citing Karpukhin et al. 2020 (Dense Passage Retrieval); 10,425 on Scholar, the first 20 fetched with 2 searches.</desc>
+  <style>
+    .bg { fill:#f3f1ea; }
+    .serif { font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; fill:#1b1b19; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill:#1b1b19; }
+    .muted { fill:#6b6a63; }
+    .accent { fill:#b4532a; }
+    .rule { stroke:#d9d6cc; stroke-width:1; }
+  </style>
+  <rect class="bg" width="1200" height="560"/>
+
+  <!-- left: name and promise -->
+  <text class="serif" x="72" y="118" font-size="50">Google Scholar,</text>
+  <text class="serif" x="72" y="176" font-size="50">from your agent.</text>
+  <text class="serif muted" x="72" y="226" font-size="21">Keyword searches and cited-by lists through the</text>
+  <text class="serif muted" x="72" y="256" font-size="21">SerpApi API. No scraping, no CAPTCHAs, a hard</text>
+  <text class="serif muted" x="72" y="286" font-size="21">search budget, and JSON you can audit later.</text>
+
+  <text class="mono" x="72" y="372" font-size="15">$ scholar_search.py cites \</text>
+  <text class="mono" x="96" y="396" font-size="15">--title "Dense Passage Retrieval</text>
+  <text class="mono" x="96" y="420" font-size="15">for Open-Domain Question</text>
+  <text class="mono" x="96" y="444" font-size="15">Answering"</text>
+
+  <text class="serif muted" x="72" y="508" font-size="15">Fig. 1. A real run, December 2026.</text>
+
+  <!-- right: the result -->
+  <line class="rule" x1="612" y1="64" x2="612" y2="496"/>
+  <text class="serif" x="648" y="96" font-size="17">Cited by: Karpukhin et al. (2020)</text>
+  <text class="mono accent" x="648" y="152" font-size="44">10,425</text>
+  <text class="serif muted" x="830" y="138" font-size="15">citing papers on Scholar;</text>
+  <text class="serif muted" x="830" y="158" font-size="15">first 20 fetched, 2 searches</text>
+
+  <line class="rule" x1="648" y1="184" x2="1128" y2="184"/>
+  <g font-size="14">
+    <text class="mono muted" x="648" y="214">2023</text><text class="serif" x="702" y="214">Retrieval-augmented generation for large language …</text>
+    <text class="mono muted" x="648" y="248">2025</text><text class="serif" x="702" y="248">Smarter, better, faster, longer: a modern bidirectional …</text>
+    <text class="mono muted" x="648" y="282">2025</text><text class="serif" x="702" y="282">Search-R1: training LLMs to reason and leverage search …</text>
+    <text class="mono muted" x="648" y="316">2024</text><text class="serif" x="702" y="316">A survey on RAG meeting LLMs</text>
+    <text class="mono muted" x="648" y="350">2025</text><text class="serif" x="702" y="350">Graph retrieval-augmented generation: a survey</text>
+    <text class="mono muted" x="648" y="384">2024</text><text class="serif" x="702" y="384">BGE M3-Embedding: multi-lingual, multi-functionality …</text>
+    <text class="serif muted" x="702" y="414">each with year, venue, citations and PDF link</text>
+  </g>
+  <line class="rule" x1="648" y1="434" x2="1128" y2="434"/>
+  <text class="mono muted" x="648" y="466" font-size="14">→ scholar_cites.json</text>
+</svg>

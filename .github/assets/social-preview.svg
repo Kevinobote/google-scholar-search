@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="t">
+  <title id="t">google-scholar-search: Google Scholar search and cited-by lists for Claude Code and Codex</title>
+  <style>
+    .serif { font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; fill:#1b1b19; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, 'DejaVu Sans Mono', Consolas, monospace; }
+    .muted { fill:#55544e; }
+    .accent { fill:#b4532a; }
+  </style>
+  <rect width="1280" height="640" fill="#f3f1ea"/>
+  <rect x="0" y="0" width="1280" height="14" fill="#b4532a"/>
+
+  <!-- left: the promise, large enough to survive a 400px thumbnail -->
+  <text class="serif" x="80" y="250" font-size="96">Google Scholar,</text>
+  <text class="serif" x="80" y="362" font-size="96">from your agent.</text>
+  <text class="serif muted" x="84" y="462" font-size="42">Search and cited-by lists for</text>
+  <text class="serif muted" x="84" y="518" font-size="42">Claude Code and Codex.</text>
+
+  <!-- right: one real number, stated exactly -->
+  <rect x="840" y="150" width="4" height="380" fill="#d9d6cc"/>
+  <text class="mono accent" x="880" y="300" font-size="92" font-weight="bold">10,425</text>
+  <text class="serif" x="884" y="380" font-size="40">papers cite</text>
+  <text class="serif" x="884" y="432" font-size="40">Dense Passage</text>
+  <text class="serif" x="884" y="484" font-size="40">Retrieval</text>
+</svg>
